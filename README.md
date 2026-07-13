@@ -78,7 +78,7 @@ ingen-ba-internship/
     W4_status.md
 
   W5_Capstone & Handover/
-    W5_capstone_deck.pptx
+    W5_capstone_deck.pdf
     W5_handover.pdf
     W5_self_eval.pdf
 
