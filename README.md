@@ -16,32 +16,37 @@ The project is designed as a public portfolio artifact. It does **not** contain 
 ```text
 ingen-ba-internship/
   README.md
-  LICENSE
-  .gitignore
-  week1_foundation/
+  LICENSE.md
+  SUBMISSION_CHECKLIST.md
+
+  W1_Foundations & Stakeholder Map/
     W1_stakeholder_map.pdf
     W1_requirements_register.xlsx
     W1_glossary.md
     W1_status.md
-  week2_market_competitor/
+
+  W2_Market & Competitor Analysis/
     W2_market_sizing.xlsx
     W2_competitor_matrix.xlsx
     W2_brief_Sentinel_Prime_AI.pdf
     W2_brief_Aido_Rover.pdf
     W2_status.md
-  week3_dashboard/
+
+  W3_BI Dashboard Build/
     W3_dashboard.twbx
     W3_dashboard_source.xlsx
     W3_data_model.md
     W3_tableau_url.md
     W3_usability_test.md
     W3_midpoint_review.pdf
-  week4_process/
+
+  W4_Process Mapping & Recommendations/
     W4_process_maps.pdf
     W4_recommendations.pdf
     W4_assumptions.md
     W4_status.md
-  week5_capstone/
+
+  W5_Capstone & Handover/
     W5_capstone_deck.pptx
     W5_handover.pdf
     W5_self_eval.pdf
