@@ -15,9 +15,8 @@ The project is designed as a public portfolio artifact. It does **not** contain 
 
 ```text
 ingen-ba-internship/
-  README.md
-  LICENSE.md
-  SUBMISSION_CHECKLIST.md
+  00_project_brief/
+    Tzu-Han_Kao_BusinessAnalyst_InternshipWorkPlan.pdf
 
   W1_Foundations & Stakeholder Map/
     W1_stakeholder_map.pdf
@@ -39,6 +38,38 @@ ingen-ba-internship/
     W3_tableau_url.md
     W3_usability_test.md
     W3_midpoint_review.pdf
+  
+    W3_SQL_Model/
+      README.md
+      W3_dashboard.db
+      query_to_dashboard_map.csv
+      validation_report.json
+  
+      sql/
+        00_schema.sql
+        00_views.sql
+        01_portfolio_kpis.sql
+        02_portfolio_product_comparison.sql
+        03_market_sizing_source_comparison.sql
+        04_market_scenario_comparison.sql
+        05_revenue_mix_base_case.sql
+        06_market_assumption_register.sql
+        07_competitor_rankings.sql
+        08_competitor_heatmap.sql
+        09_competitor_detail.sql
+        10_visual_source_register.sql
+  
+      tableau_extracts/
+        01_portfolio_kpis.csv
+        02_portfolio_product_comparison.csv
+        03_market_sizing_source_comparison.csv
+        04_market_scenario_comparison.csv
+        05_revenue_mix_base_case.csv
+        06_market_assumption_register.csv
+        07_competitor_rankings.csv
+        08_competitor_heatmap.csv
+        09_competitor_detail.csv
+        10_visual_source_register.csv
 
   W4_Process Mapping & Recommendations/
     W4_process_maps.pdf
@@ -50,6 +81,10 @@ ingen-ba-internship/
     W5_capstone_deck.pptx
     W5_handover.pdf
     W5_self_eval.pdf
+
+  LICENSE.md
+  README.md
+  SUBMISSION_CHECKLIST.md
 ```
 
 ## Week-by-week deliverables
