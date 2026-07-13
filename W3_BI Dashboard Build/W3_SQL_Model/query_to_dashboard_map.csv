@@ -1,0 +1,11 @@
+﻿Dashboard page,Visual / purpose,SQL file,Tableau extract
+Page 1 — Portfolio Overview,KPI cards,01_portfolio_kpis.sql,01_portfolio_kpis.csv
+Page 1 — Portfolio Overview,Product comparison table / opportunity-confidence view,02_portfolio_product_comparison.sql,02_portfolio_product_comparison.csv
+Page 2 — Market Sizing,Source-level TAM/SAM/SOM comparison,03_market_sizing_source_comparison.sql,03_market_sizing_source_comparison.csv
+Page 2 — Market Sizing,Conservative/Base/Upside scenario chart,04_market_scenario_comparison.sql,04_market_scenario_comparison.csv
+Page 2 — Market Sizing,Base-case hardware vs recurring revenue,05_revenue_mix_base_case.sql,05_revenue_mix_base_case.csv
+Page 2 — Market Sizing,Assumptions and validation table,06_market_assumption_register.sql,06_market_assumption_register.csv
+Page 3 — Competitor Landscape,Ranked competitor score bars,07_competitor_rankings.sql,07_competitor_rankings.csv
+Page 3 — Competitor Landscape,Capability heatmap,08_competitor_heatmap.sql,08_competitor_heatmap.csv
+Page 3 — Competitor Landscape,Competitor detail panel,09_competitor_detail.sql,09_competitor_detail.csv
+All pages,Source citations / tooltip source register,10_visual_source_register.sql,10_visual_source_register.csv

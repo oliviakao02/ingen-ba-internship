@@ -1,0 +1,3 @@
+﻿product_id,product_name,product_anchor,avg_tam_proxy_usd_bn,avg_sam_proxy_usd_bn,avg_som_proxy_usd_mn,base_hardware_revenue_usd_mn,base_recurring_arr_usd_mn,base_first_year_revenue_usd_mn,revenue_basis,model_confidence,scenario_confidence,competitor_count,avg_competitor_score,primary_validation_need
+SENT,Sentinel Prime AI,Security & Video Analytics Platform,4.44,1.33,3.33,0.0,18.0,18.0,ARR,Medium-high,Low-medium,9,3.85,"Confirm pricing basis, initial vertical, required VMS/camera integrations, and product maturity."
+AIDO,Aido Rover,Mobile Aido Service Platform,4.24,1.27,1.27,20.25,5.4,25.65,First-year revenue,Medium-low,Low-medium,10,3.84,"Confirm first target vertical, commercial readiness, deployment economics, and hardware/RaaS/hybrid selling model."

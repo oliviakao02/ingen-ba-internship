@@ -1,0 +1,59 @@
+﻿source_id,product_id,source_name,source_type,used_for,reliability,limitation,url,access_date
+SRC-C-A04,AIDO,Ascento — source bundle,Competitor evidence bundle,"Ascento capability scoring, traction, pricing signals, and validation caveats",Medium-high,Early-stage scale; public pricing absent,"https://www.startupticker.ch/en/news/usd-4-3-million-pre-seed-funding-round-fuels-ascento-s-growth
+https://www.venturelab.swiss/ascento
+https://www.grstiftung.ch/en/funding/portfolio~grs-075-22~.html",2026-06-26
+SRC-C-A05,AIDO,Boston Dynamics Spot — source bundle,Competitor evidence bundle,"Boston Dynamics Spot capability scoring, traction, pricing signals, and validation caveats",High/Medium,Pricing report is not official price sheet,"https://bostondynamics.com/products/spot/
+https://www.businessinsider.com/robot-dogs-quadruped-data-center-security-boston-dynamics-ghost-robotics-2026-3",2026-06-26
+SRC-C-A02,AIDO,Cobalt AI / Cobalt Robotics — source bundle,Competitor evidence bundle,"Cobalt AI / Cobalt Robotics capability scoring, traction, pricing signals, and validation caveats",Medium,Post-acquisition direction needs validation,"https://www.cobaltai.com/news-updates/
+https://forgeglobal.com/cobalt-robotics_ipo/
+https://www.securitysales.com/news/cobalt-robotics-funding-security-robots/73270/
+https://www.robotics247.com/topic/tag/Cobalt_Robotics",2026-06-26
+SRC-C-A10,AIDO,Diligent Robotics / Moxi — source bundle,Competitor evidence bundle,"Diligent Robotics / Moxi capability scoring, traction, pricing signals, and validation caveats",Medium-high,Acquisition status should be updated before final brief,"https://www.therobotreport.com/diligent-robotics-ceo-discusses-road-to-1m-hospital-deliveries-future-moxi-destinations/
+https://www.reuters.com/business/healthcare-pharmaceuticals/diligent-robotics-eyes-senior-living-market-it-expands-beyond-hospitals-2025-10-14/
+https://www.investors.com/news/technology/serve-robotics-buying-diligent-robotics/",2026-06-26
+SRC-C-A06,AIDO,Ghost Robotics Vision 60 — source bundle,Competitor evidence bundle,"Ghost Robotics Vision 60 capability scoring, traction, pricing signals, and validation caveats",Medium-high,Defense/commercial mix may not map to Aido’s target,"https://www.ghostrobotics.io/
+https://www.prnewswire.com/news-releases/ghost-robotics-unveils-new-manipulator-arm-for-the-vision-60-q-ugv-302637870.html
+https://www.businessinsider.com/robot-dogs-quadruped-data-center-security-boston-dynamics-ghost-robotics-2026-3",2026-06-26
+SRC-C-A09,AIDO,Keenon Robotics — source bundle,Competitor evidence bundle,"Keenon Robotics capability scoring, traction, pricing signals, and validation caveats",Medium,Third-party funding/revenue claims require validation,"https://www.keenon.com/
+https://ca.finance.yahoo.com/news/keenon-robotics-continues-global-lead-042900709.html
+https://www.taiwannews.com.tw/news/6189319
+https://www.stocktitan.net/news/YYGH/yy-group-deepens-strategic-collaboration-with-keenon-robotics-to-vekvytnkkplv.html",2026-06-26
+SRC-C-A01,AIDO,Knightscope — source bundle,Competitor evidence bundle,"Knightscope capability scoring, traction, pricing signals, and validation caveats",High,Revenue scale remains small and losses are material,"https://knightscope.com/
+https://ir.knightscope.com/sec-filings
+https://www.businesswire.com/news/home/20260330703849/en/Knightscope-Reports-2025-Results-Advances-Autonomous-Security-Force",2026-06-26
+SRC-C-A08,AIDO,Pudu Robotics — source bundle,Competitor evidence bundle,"Pudu Robotics capability scoring, traction, pricing signals, and validation caveats",Medium-high,"Broad service robotics category, not patrol-specific","https://www.pudurobotics.com/
+https://www.pudurobotics.com/zh-HK/news/pudu-robotics-raises-150-million-exceeds-1-5-billion-valuation
+https://siliconangle.com/2026/04/24/pudu-robotics-raises-nearly-150m-1-5b-valuation-deploy-embodied-ai-technology/",2026-06-26
+SRC-C-A07,AIDO,Relay Robotics — source bundle,Competitor evidence bundle,"Relay Robotics capability scoring, traction, pricing signals, and validation caveats",Medium-high,Pricing and customer economics not public,"https://relayrobotics.com/press
+https://www.businesswire.com/news/home/20230604005020/en/Relay-Robotics-Introduces-Relay2-The-New-High-Capacity-Hotel-Delivery-Robot
+https://www.robotics247.com/article/relay_robotics_acquires_savioke_raises_10m_for_service_robot_expansion/Machine_Learning",2026-06-26
+SRC-C-A03,AIDO,SMP Robotics — source bundle,Competitor evidence bundle,"SMP Robotics capability scoring, traction, pricing signals, and validation caveats",Medium,Customer/funding scale is less visible,"https://smpsecurityrobot.com/
+https://smprobotics.com/about_smp_robotics_company/smp_robotics_news/
+https://www.linkedin.com/posts/smp-robotics-systems_vms-videomanagementsystem-securityrobotics-activity-7348809058289688576-7ISX",2026-06-26
+SRC-A03,AIDO,Grand View Research — Security Robots,Market size / CAGR,Security/patrol market proxy,Medium,Includes defense/security robots; not all are commercial facility robots,https://www.grandviewresearch.com/industry-analysis/security-robots-market-report,2026-06-26
+SRC-A02,AIDO,MarketsandMarkets — Service Robotics,Market size / CAGR,Top-down market proxy,Medium,Broad service robotics category; may include robots unrelated to Aido Rover,https://www.marketsandmarkets.com/Market-Reports/service-robotics-market-681.html,2026-06-26
+SRC-A04,AIDO,ResearchAndMarkets — Service Robotics,Market size / CAGR,Top-down cross-check,Medium,Report preview only; scope may be broad,https://www.researchandmarkets.com/reports/6009731/service-robotics-market-size-share-trends,2026-06-26
+SRC-A01,AIDO,IFR World Robotics — Service Robots,Professional service robot units,Robotics adoption context,High,Units are not product-specific and do not map directly to Aido’s target segment,https://ifr.org/ifr-press-releases/news/sales-of-service-robots-up-30-worldwide,2026-06-26
+SRC-A05,AIDO,San Antonio Report — Knightscope K5 contract,Public contract price,Pricing proxy for RaaS/security robot subscription,Medium-high,One public-sector contract; not a general market price,https://sanantonioreport.org/san-antonio-airport-security-robot-contract/,2026-06-26
+SRC-A06,AIDO,IEEE Spectrum — Boston Dynamics Spot,Robot purchase price,Hardware ASP proxy,Medium,Older price reference; Spot is not a direct competitor for all Rover use cases,https://spectrum.ieee.org/boston-dynamics-spot-robot-dog-now-available,2026-06-26
+SRC-C-S06,SENT,Ambient.ai — source bundle,Competitor evidence bundle,"Ambient.ai capability scoring, traction, pricing signals, and validation caveats",Medium-high,Company self-reported; requires independent customer validation,"https://www.ambient.ai/
+https://www.ambient.ai/press/ambient-doubles-new-arr-...",2026-06-26
+SRC-C-S05,SENT,BriefCam — source bundle,Competitor evidence bundle,"BriefCam capability scoring, traction, pricing signals, and validation caveats",High,BriefCam is now part of larger Canon/Milestone ecosystem,https://www.briefcam.com/company/news/canon-grows-video-surveillance-portfoli...,2026-06-26
+SRC-C-S08,SENT,Coram AI — source bundle,Competitor evidence bundle,"Coram AI capability scoring, traction, pricing signals, and validation caveats",Medium-high,Single article; should verify through company/customer sources,https://www.businessinsider.com/coram-turn-security-cameras-into-ai-detective...,2026-06-26
+SRC-C-S07,SENT,Eagle Eye Networks / Brivo — source bundle,Competitor evidence bundle,"Eagle Eye Networks / Brivo capability scoring, traction, pricing signals, and validation caveats",Medium,Post-merger packaging should be revalidated,https://www.een.com/blog/eagle-eye-networks-to-fund-ai-product-development-ge...,2026-06-26
+SRC-C-S03,SENT,Genetec — source bundle,Competitor evidence bundle,"Genetec capability scoring, traction, pricing signals, and validation caveats",Medium-high,Market leadership article relies partly on company announcement,"https://www.genetec.com/
+https://securityonscreen.com/genetec-video-surveilla...",2026-06-26
+SRC-C-S04,SENT,Milestone Systems — source bundle,Competitor evidence bundle,"Milestone Systems capability scoring, traction, pricing signals, and validation caveats",High,Does not isolate Sentinel-like AI detection revenue,"https://www.milestonesys.com/
+https://www.milestonesys.com/company/news/press...",2026-06-26
+SRC-C-S02,SENT,Motorola Solutions / Avigilon — source bundle,Competitor evidence bundle,"Motorola Solutions / Avigilon capability scoring, traction, pricing signals, and validation caveats",High,Segment-level financial detail may not isolate Avigilon-specific performance,"https://www.avigilon.com/
+https://www.motorolasolutions.com/en_us/video-secur...",2026-06-26
+SRC-C-S09,SENT,Scylla AI — source bundle,Competitor evidence bundle,"Scylla AI capability scoring, traction, pricing signals, and validation caveats",Medium-low,Less third-party validation,https://www.scylla.ai/how-ai-powered-video-analytics-enhances-multi-site-surv...,2026-06-26
+SRC-C-S01,SENT,Verkada — source bundle,Competitor evidence bundle,"Verkada capability scoring, traction, pricing signals, and validation caveats",High for product claims; high for Reuters valuation,Pricing and exact customer deployment economics remain quote-based,"https://www.verkada.com/
+https://www.verkada.com/security-cameras/
+https://ww...",2026-06-26
+SRC-S04,SENT,Fortune Business Insights — Video Analytics,Market size / CAGR,Top-down cross-check,Medium,Market research preview; methodology limited in free tier,https://www.fortunebusinessinsights.com/industry-reports/video-analytics-market-101114,2026-06-26
+SRC-S01,SENT,Grand View Research — Video Analytics,Market size / CAGR,Top-down market proxy,Medium,Broad video analytics category; may include use cases outside security operations,https://www.grandviewresearch.com/industry-analysis/video-analytics-market,2026-06-26
+SRC-S03,SENT,MarketsandMarkets — VSaaS,Market size / CAGR,Adjacent market ceiling,Medium,VSaaS includes cloud video platforms beyond AI analytics,https://www.marketsandmarkets.com/PressReleases/vsaas.asp,2026-06-26
+SRC-S02,SENT,MarketsandMarkets — Video Analytics,Market size / CAGR,Top-down market proxy,Medium,Market definition may include multiple applications and verticals,https://www.marketsandmarkets.com/PressReleases/iva.asp,2026-06-26
+SRC-S05,SENT,Milestone / BriefCam,Product modules / feature evidence,Product functionality proxy,Medium-high,Does not provide full public pricing; used for qualitative fit,https://www.milestonesys.com/products/software/briefcam/,2026-06-26
+SRC-S06,SENT,Verkada,Product positioning,Integrated security stack comparator,Medium-high,Private company; pricing details may require quote,https://www.verkada.com/,2026-06-26

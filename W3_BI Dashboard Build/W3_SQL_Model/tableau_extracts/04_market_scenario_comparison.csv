@@ -1,0 +1,7 @@
+﻿product_id,product_name,scenario,scenario_sort,target_units,units_per_target,price_primary_usd,price_recurring_usd,adoption_rate_pct,hardware_revenue_usd_mn,recurring_arr_usd_mn,first_year_revenue_usd_mn,recurring_share_pct,revenue_basis,confidence,validation_needed
+AIDO,Aido Rover,Conservative,1,5000,1.0,25000.0,6000.0,0.5,0.625,0.15,0.775,19.35,First-year revenue,Low,Validate whether Aido Rover is commercial-ready for facility deployment
+AIDO,Aido Rover,Base,2,15000,2.0,45000.0,12000.0,1.5,20.25,5.4,25.65,21.05,First-year revenue,Low-medium,Replace ASP/support fee with internal model; confirm target verticals
+AIDO,Aido Rover,Upside,3,35000,4.0,75000.0,18000.0,3.0,315.0,75.6,390.6,19.35,First-year revenue,Low,"Requires mature deployment, support model, and strong channel/customer demand"
+SENT,Sentinel Prime AI,Conservative,1,10000,50.0,120.0,0.0,1.0,0.0,0.6,0.6,100.0,ARR,Low-medium,"Replace target-site count, price, and adoption with internal ICP assumptions"
+SENT,Sentinel Prime AI,Base,2,25000,100.0,240.0,0.0,3.0,0.0,18.0,18.0,100.0,ARR,Low-medium,Validate pricing model and initial GTM verticals
+SENT,Sentinel Prime AI,Upside,3,50000,200.0,420.0,0.0,5.0,0.0,210.0,210.0,100.0,ARR,Low,"Requires product maturity, integrations, and channel capacity"

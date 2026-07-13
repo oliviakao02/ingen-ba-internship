@@ -1,0 +1,84 @@
+{
+  "database": "W3_dashboard.db",
+  "integrity_check": "ok",
+  "foreign_key_issues": [],
+  "table_row_counts": {
+    "dim_product": 2,
+    "dim_source": 31,
+    "fact_market_topdown": 7,
+    "fact_market_scenario": 6,
+    "fact_assumption": 11,
+    "dim_competitor": 19,
+    "fact_competitor_score": 152
+  },
+  "view_row_counts": {
+    "vw_portfolio_summary": 2,
+    "vw_market_scenario_detail": 6,
+    "vw_topdown_source_detail": 7,
+    "vw_competitor_rank": 19,
+    "vw_competitor_heatmap": 152,
+    "vw_assumption_register": 11
+  },
+  "query_outputs": [
+    {
+      "query_file": "01_portfolio_kpis.sql",
+      "extract_file": "01_portfolio_kpis.csv",
+      "row_count": 1,
+      "column_count": 6
+    },
+    {
+      "query_file": "02_portfolio_product_comparison.sql",
+      "extract_file": "02_portfolio_product_comparison.csv",
+      "row_count": 2,
+      "column_count": 15
+    },
+    {
+      "query_file": "03_market_sizing_source_comparison.sql",
+      "extract_file": "03_market_sizing_source_comparison.csv",
+      "row_count": 7,
+      "column_count": 19
+    },
+    {
+      "query_file": "04_market_scenario_comparison.sql",
+      "extract_file": "04_market_scenario_comparison.csv",
+      "row_count": 6,
+      "column_count": 16
+    },
+    {
+      "query_file": "05_revenue_mix_base_case.sql",
+      "extract_file": "05_revenue_mix_base_case.csv",
+      "row_count": 4,
+      "column_count": 5
+    },
+    {
+      "query_file": "06_market_assumption_register.sql",
+      "extract_file": "06_market_assumption_register.csv",
+      "row_count": 11,
+      "column_count": 11
+    },
+    {
+      "query_file": "07_competitor_rankings.sql",
+      "extract_file": "07_competitor_rankings.csv",
+      "row_count": 19,
+      "column_count": 12
+    },
+    {
+      "query_file": "08_competitor_heatmap.sql",
+      "extract_file": "08_competitor_heatmap.csv",
+      "row_count": 152,
+      "column_count": 9
+    },
+    {
+      "query_file": "09_competitor_detail.sql",
+      "extract_file": "09_competitor_detail.csv",
+      "row_count": 19,
+      "column_count": 16
+    },
+    {
+      "query_file": "10_visual_source_register.sql",
+      "extract_file": "10_visual_source_register.csv",
+      "row_count": 31,
+      "column_count": 9
+    }
+  ]
+}

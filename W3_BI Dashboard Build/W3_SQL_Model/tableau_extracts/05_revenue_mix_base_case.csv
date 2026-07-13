@@ -1,0 +1,5 @@
+﻿product_id,product_name,revenue_component,revenue_usd_mn,component_sort
+AIDO,Aido Rover,Hardware / one-time revenue,20.25,1
+AIDO,Aido Rover,Recurring ARR,5.4,2
+SENT,Sentinel Prime AI,Hardware / one-time revenue,0.0,1
+SENT,Sentinel Prime AI,Recurring ARR,18.0,2
